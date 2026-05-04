@@ -1,0 +1,10 @@
+# Файли налаштувань IntelliJ IDEA
+.idea/
+*.iml
+
+# Зібраний (скомпільований) код
+out/
+
+# Системні файли Windows/Mac
+.DS_Store
+Thumbs.db
